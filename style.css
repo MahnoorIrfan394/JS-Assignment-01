@@ -1,380 +1,230 @@
 
-*{
+/* GENERAL CSS */
+
+* {
     margin: 0;
     padding: 0;
-    box-sizing:border-box ;
+    box-sizing: border-box;
 }
+
 body {
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	min-height: 100vh;
-	background: #0f1419;
-	margin: 0;
-	font-family: Arial, sans-serif;
-	padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #17212b;
+    min-height: 100vh;
+    padding: 20px;
 }
-/*--------------- WINTER--------------  */
-.wraps-winter {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 30px;
-	justify-content: center;
-	max-width: 1200px;
-	width: 100%;
-    background-image:  url(https://images.unsplash.com/photo-1418985991508-e47386d96a71?w=1200);
-      background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  
-}
-.winter-card {
-	position: relative;
-	flex: 1 1 300px;
-	max-width: 320px;
-     border-radius: 16px;
-  overflow: hidden;
-  background-color: lightskyblue;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
-  transition: transform 0.35s ease, box-shadow 0.35s ease;
-  z-index: 1;
-}
-.winter-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
- background-image:   linear-gradient(
-      135deg, 
-      rgba(186, 230, 253, 0.48) 0%, 
-      rgba(255, 255, 255, 0.55) 100%
-    ),
-    url("https://images.unsplash.com/photo-1483664852095-d6cc6870702d?w=800");
-  background-size: cover;
-  background-size: cover;
-  background-position: center;
-  opacity: 0;
-  transform: scale(1.06);
-  transition: opacity 0.45s ease, transform 0.6s ease;
-  z-index: -1;
-}
-.win-card:hover , .spr-card:hover , .summer-card:hover, .autumn-card:hover{
-  transform: translateY(-5px);
-  box-shadow: 0 15px 30px rgba(14, 165, 233, 0.25);
-}
-.winter-card:hover::before ,.spring-card:hover::before,.summer-card:hover::before,.autumn-card:hover::before{
-  opacity: 1;
-  transform: scale(1);
-}
-.winter-card .win-card ,.spring-card .spr-card,.summer-card .summ-card,.autumn-card .aut-card  {
-  position: relative;
-  z-index: 2;
-  background: transparent !important;
-}
-.win-card,.aut-card,.spr-card,.summ-card {
-	position: relative;
-	width: 100%;
-	height: 450px;
-	background: #ffffff;
-	border-radius: 20px;
-	overflow: hidden;
-	transition: transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.6s ease;
-	cursor: pointer;
-}
-.win-card::before,.aut-card::before,.spr-card::before,.summ-card::before {
-	content: '';
-	position: absolute;
-	top: 0;
-	left: -50%;
-	width: 200%;
-	height: 100%;
-	background: linear-gradient( 45deg, rgba(0, 255, 236, 0.1), rgba(0, 255, 236, 0.3));
-	transform: skewX(-25deg);
-	transition: left 0.6s ease;
-	z-index: 1;
-}
- .win-content h2,.summ-content h2 ,.aut-content h2,.spr-content h2{
-	margin: 15px 0;
-	font-size: 24px;
-	color: #333;
-	transition: color 0.6s ease;
-}
-.win-content p ,.summ-content p ,.aut-content p ,.spr-content p {
-	margin: 0;
-	color: #666;
-	font-size: 14px;
-	line-height: 1.7;
-}
-.win-card:hover,.summ-card:hover ,.aut-card:hover ,.spr-card:hover {
-	transform: translateY(-3px) rotate(1deg);
-	box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
-}
-.win-card:hover::before,.summ-card:hover::before,.aut-card:hover::before,.spr-card:hover::before {
-	left: 100%;
-}
-.win-content ,.summ-content ,.aut-content ,.spr-content {
-	padding: 20px;
-	text-align: center;
-	position: relative;
-	z-index: 2;
-	height: 65%;
-	display: flex;
-	flex-direction: column;
-	justify-content: space-between;
-}
-.card-image {
-	width: 100%;
-	height: 200px;
-	object-fit: cover;
-	border-radius: 10px 10px 0 0;
-	transition: transform 0.6s ease;
-}
- .win-card:hover .card-image,.summ-card:hover .card-image,.aut-card:hover .card-image,.spr-card:hover .card-image {
-	transform: scale(1.05);
-}
-.win-card:hover h2 {
-	color:darkblue;
-}
-.win-card a,.summ-card a,.aut-card a,.spr-card a {
-	text-decoration: none;
-	display: inline-block;
-	background: #262626;
-	margin-top: 15px;
-	padding: 10px 30px;
-	color: #fff;
-	border-radius: 50px;
-}
-.win-card:hover a {
-	background:darkblue;
-}
-/* -----------SPRING------------ */
-.wraps-spring {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 30px;
-	justify-content: center;
-	max-width: 1200px;
-	width: 100%;
-    background-image:linear-gradient( to top,  rgba(12, 36, 18, 0.94) 0%,  rgba(18, 52, 26, 0.65) 40%,  rgba(18, 52, 26, 0) 75%
-  ),  url(https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1200);
-      background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-.spring-card {
-	position: relative;
-	flex: 1 1 300px;
-	max-width: 320px;
-     border-radius: 16px;
-  overflow: hidden;
-  background-color:rgb(154, 184, 102);
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
-  transition: transform 0.35s ease, box-shadow 0.35s ease;
-  z-index: 1;
-}
-.spring-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
- background-image:   linear-gradient(
-        to bottom, 
-      rgba(255, 255, 255, 0.48), 
-      rgba(220, 252, 231, 0.56)
-    ),
 
-    url("https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=800");
-  background-size: cover;
-  background-size: cover;
-  background-position: center;
-  opacity: 0;
-  transform: scale(1.06);
-  transition: opacity 0.45s ease, transform 0.6s ease;
-  z-index: -1;
+/* HEADER */
+
+.top-area {
+    text-align: center;
+    padding: 30px 10px;
+    color: white;
 }
-.spr-card:hover h2 {
-	color:green;
+
+.top-area h1 {
+    font-size: 35px;
+    color: #f5c77e;
+    margin-bottom: 12px;
 }
-.spr-card:hover a {
-	background:green;
+
+.top-area p {
+    color: #d1d5db;
+    font-size: 15px;
 }
-/* -----------SUMMER------------ */
-.wraps-summer {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 30px;
-	justify-content: center;
-	max-width: 1200px;
-	width: 100%;
-    background-image: url(https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200);
-      background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+
+/* MAIN CARD */
+
+#season-box {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
-.summer-card {
-	position: relative;
-	flex: 1 1 300px;
-	max-width: 320px;
-     border-radius: 16px;
-  overflow: hidden;
-  background-color:burlywood;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
-  transition: transform 0.35s ease, box-shadow 0.35s ease;
-  z-index: 1;
+
+.season-card {
+    width: 100%;
+    max-width: 850px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: 0.4s;
 }
-.summer-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
- background-image:   linear-gradient(
-      135deg, 
-      rgba(255, 251, 235, 0.55) 0%, 
-      rgba(254, 215, 170, 0.62) 100%
-    ),url("https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=800");
-  background-size: cover;
-  background-size: cover;
-  background-position: center;
-  opacity: 0;
-  transform: scale(1.06);
-  transition: opacity 0.45s ease, transform 0.6s ease;
-  z-index: -1;
+
+.season-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
 }
-.summ-card:hover h2 {
-	color:gold;
+
+/* SEASON IMAGE */
+
+.season-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
 }
-.summ-card:hover a {
-	background:goldenrod;
+
+/* CONTENT */
+
+.season-info {
+    text-align: center;
+    padding: 30px;
 }
+
+.season-info h2 {
+    font-size: 28px;
+    color: #263238;
+    margin-bottom: 15px;
+}
+
+.season-info p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.season-info a {
+    display: inline-block;
+    text-decoration: none;
+    background: #263238;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+/* SPRING */
+
+.spring {
+    border-bottom: 6px solid #64a65d;
+}
+
+.spring h2 {
+    color: #478b45;
+}
+
+.spring a:hover {
+    background: #478b45;
+}
+
+/* SUMMER */
+
+.summer {
+    border-bottom: 6px solid #e8b348;
+}
+
+.summer h2 {
+    color: #c28b19;
+}
+
+.summer a:hover {
+    background: #c28b19;
+}
+
 /* AUTUMN */
-.wraps-autumn {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 30px;
-	justify-content: center;
-	max-width: 1200px;
-	width: 100%;
-    background-image:url(https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=1200);
-      background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-.autumn-card {
-	position: relative;
-	flex: 1 1 300px;
-	max-width: 320px;
-     border-radius: 16px;
-  overflow: hidden;
-  background-color:chocolate;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
-  transition: transform 0.35s ease, box-shadow 0.35s ease;
-  z-index: 1;
-}
-.autumn-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
- background-image: linear-gradient(
-  135deg, 
-      rgba(255, 255, 255, 0.30) 0%, 
-      rgba(255, 255, 255, 0.65) 100%
-    ),url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800");
-  background-size: cover;
-  background-size: cover;
-  background-position: center;
-  opacity: 0;
-  transform: scale(1.06);
-  transition: opacity 0.45s ease, transform 0.6s ease;
-  z-index: -1;
-}
-.aut-card:hover h2 {
-	color:brown;
-}
-.aut-card:hover a {
-	background-color:brown;
-}
-/* cookies for invaild input */
-/* ================= ELSE COOKIE CARD ================= */
-.wraps-error {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  min-height: 80vh;
-  padding: 40px 20px;
+
+.autumn {
+    border-bottom: 6px solid #bd733d;
 }
 
-.cookie-card {
-  width: 85%;
-  max-width: 300px;
-  background-color: #ffffff;
-  border-radius: 16px;
-  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
-              rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
-  margin-top: 25px;
+.autumn h2 {
+    color: #a85d2d;
 }
 
-.cookie-inner {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 36px 24px 24px;
-  position: relative;
+.autumn a:hover {
+    background: #a85d2d;
 }
 
-.cookie-icon {
-  position: relative;
-  margin-top: -60px; 
-  margin-bottom: 24px;
+/* WINTER */
+
+.winter {
+    border-bottom: 6px solid #6c9fbd;
 }
 
-.cookie-inner h5 {
-  font-size: 16px;
-  font-weight: 700;
-  color: #3f3f46;
-  margin-bottom: 8px;
-  align-self: flex-start;
+.winter h2 {
+    color: #397b9f;
 }
 
-.cookie-inner p {
-  width: 100%;
-  font-size: 14px;
-  line-height: 1.5;
-  color: #52525b;
-  text-align: justify;
-  margin-bottom: 24px;
+.winter a:hover {
+    background: #397b9f;
 }
 
-.cookie-actions {
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+/* ERROR CARD */
+
+.error-card {
+    max-width: 400px;
+    width: 100%;
+    background: white;
+    text-align: center;
+    padding: 40px 25px;
+    border-radius: 15px;
 }
 
-.cookie-hint {
-  font-size: 13px;
-  font-weight: 600;
-  color: #71717a;
+.error-card h2 {
+    color: #a34d3b;
+    margin-bottom: 15px;
 }
 
-.cookie-btn {
-  border: none;
-  cursor: pointer;
-  font-size: 14px;
-  font-weight: 600;
-  padding: 9px 26px;
-  border-radius: 8px;
-  color: #634647;
-  background-color: #ddad81;
-  transition: all 0.25s ease;
+.error-card p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
 }
 
-.cookie-btn:hover {
-  color: #ddad81;
-  background-color: #634647;
+.error-card button {
+    padding: 11px 25px;
+    background: #a34d3b;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
 }
+
+.error-card button:hover {
+    background: #713629;
+}
+
+/* MOBILE RESPONSIVE */
 
 @media (max-width: 768px) {
-	.single-card {
-		flex: 1 1 100%;
-		max-width: 400px;
-	}
+
+    .top-area h1 {
+        font-size: 28px;
+    }
+
+    .season-card img {
+        height: 250px;
+    }
+
+    .season-info {
+        padding: 22px;
+    }
+
+    .season-info h2 {
+        font-size: 23px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .season-card img {
+        height: 200px;
+    }
+
+    .season-info h2 {
+        font-size: 21px;
+    }
+
+    .season-info p {
+        font-size: 14px;
+    }
+
 }
